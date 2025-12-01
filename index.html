@@ -1,0 +1,514 @@
+<!DOCTYPE html
+<html lang="vi">
+  <head>
+    <title>Du lịch Hà Tĩnh</title>
+    <meta charset="utf-8">
+    <meta name="Du lịch Hà Tĩnh description" content="Du lịch Hà Tĩnh">
+    <meta name="keywords" content="Du lịch Hà Tĩnh món ăn địa điểm">
+    <meta name="author" content="Nguyễn Duy Đạt">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* Menu ngang */
+        .blex {
+
+        
+        nav {
+            background-color: #022938;
+            padding: 10px 0;
+            
+        }
+
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        li {
+            margin: 0 20px;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            display: flex;
+            align-items: center;
+            transition: background-color 0.3s;
+        }
+
+        a:hover {
+            background-color: #a41276;
+            border-radius: 50px;
+            transform: scale(1.1); /* Phóng to nhẹ */
+    
+        }
+
+        a i {
+            margin-right: 8px;
+        }
+    }
+
+        /* Nội dung các section */
+        .content {
+            display: none;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 800px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .content.active {
+            display: block;
+        }
+
+        h2 {
+            color: #333;
+        }
+    
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 2em;
+        }
+        
+    </style>
+     <!-- Thêm Font Awesome CDN -->
+  </head>
+  <body  style="background:#eff2f3">
+    <div class="box1">
+    <!-- Thêm Font Awesome cho icon -->
+    <style>
+        .login-button {
+            position: absolute; /* Định vị ở góc phải */
+            top: 10px; /* Cách đỉnh 10px */
+            right: 10px; /* Cách phải 10px */
+            background-color: #2e14d1; /* Màu nền xanh */
+            color: rgb(244, 239, 239); /* Màu chữ trắng */
+            border: none; /* Không viền */
+            padding: 10px 15px; /* Khoảng cách trong */
+            border-radius: 5px; /* Bo góc */
+            cursor: pointer; /* Con trỏ chuột thành tay */
+            font-size: 16px; /* Kích thước chữ */
+            display: flex; /* Sử dụng flexbox để căn icon và text */
+            align-items: center; /* Căn giữa theo chiều dọc */
+            gap: 8px; /* Khoảng cách giữa icon và text */
+        }
+        .login-button:hover {
+            background-color: #0056b3; /* Màu khi hover */
+        }
+        a {
+            text-decoration: none;
+        }
+    </style>
+    <!-- Khung đăng nhập -->
+    <button class="login-button">
+        <i class="fas fa-sign-in-alt"></i> <!-- Icon đăng nhập từ Font Awesome -->
+        <a href="Đăng nhập.html">Đăng nhập</a>
+    </button>
+    </div>
+    <style>
+        .box2 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 10px;
+        }
+        .h2 {
+            text-decoration: none;
+          }
+        span img {
+             border-radius:50%;
+        }
+        
+    </style>
+    <div class="box2">
+    <span><img src="optimized-image.png"width="100px"></span>
+    <span><b>A3K57-NVT</b></span>
+    </div>
+    <style>
+    .box3 {
+        background-color: #0e4250;
+        padding: 10px 0;
+        margin: 0px;
+        border-radius: 2px;
+        
+    }
+    h1 {
+        color: #ededf4;
+        text-align: center; 
+    }
+    </style>
+    <div class="box3">
+    <h1 >Du lịch Hà Tĩnh </h1>
+	  <h2 style="text-align: center; color: #efeff1;">2025-2026</h2>
+    </div>
+    <div class="blex">
+    <nav>
+        <ul class="menu">
+            <li><a href="./index.html" data-section="home"><i class="fas fa-home"></i>TRANG CHỦ</a></li>
+            <li><a href="./Giới thiệu.html" data-section="about"><i class="fas fa-info-circle"></i>GIỚI THIỆU</a></li>
+            <li><a href="./co.html" data-section="news"><i class="fas fa-newspaper"></i>TIN TỨC/SỰ KIỆN</a></li>
+            <li><a href="./Liên hệ.html" data-section="contact"><i class="fas fa-envelope"></i>LIÊN HỆ</a></li>
+        </ul>
+    </nav>
+    </div>
+        <img src="./anhth/banner.png"width="100%"height="500px">
+    <br><br><br>
+    <p style="text-align: center;">Hà Tĩnh, một tỉnh ven biển miền Trung Việt Nam, là điểm du lịch hấp dẫn với sự hòa quyện của thiên nhiên hoang sơ, di sản lịch sử phong phú và văn hóa đậm chất miền Trung.</p>
+<br>
+    <header>
+        Các Điểm Du Lịch Nổi Tiếng Tại Hà Tĩnh
+    </header>
+    <style>
+      .container {
+      h2 {
+        color: #2c3e50;
+        text-align: center; 
+      }
+      h3 {
+        color: #0f7deb;
+        text-indent:4cm ; 
+      }
+      p {
+        text-indent:5cm ; 
+        
+      }
+    }
+    </style>
+    <div class="container">
+        <section id="den-ca">
+           <h2>Đền Cả</h2>
+            <div class="section">
+                <h3>1. Tên và vị trí địa lý</h3>
+                <p><b>Tên:</b> Đền Cả.</p>
+                <p><b>Vị trí địa lý:</b> Nằm tại xã Ích Hậu, huyện Lộc Hà, Tỉnh Hà Tĩnh, cách trung tâm huyện khoảng 5 km và cách thành phố Hà Tĩnh khoảng 20 km.</p>
+                <p><b>Cách di chuyển:</b> Từ Trường THPT Nguyễn Văn Trỗi (Lộc Hà) đến Đền Cả mất khoảng 10–15 phút đi xe máy, theo tuyến đường Phù Lưu – Ích Hậu.</p>
+            </div>
+            <div class="section">
+                <h3>2. Lịch sử và nguồn gốc</h3>
+                <p><b>Nguồn gốc hình thành:</b> Đền Cả được xây dựng theo cách ở đây hàng trăm năm, là một trong những ngôi đền cổ nhất vùng Lộc Hà.
+                  </p><p> Theo truyền thuyết địa phương, đền được lập để thờ Phật và các vị thần bảo hộ dân làng, cầu cho mưa thuận gió hòa, mùa màng tươi tốt.</p>
+                <p><b>Sự kiện:</b> Đền từng hư hỏng qua thời gian chiến tranh, sau đó được trùng tu và tôn tạo nhiều lần, đặc biệt vào những năm 2000–2010
+                  </p><p> với sự đóng góp của nhân dân và Phật tử địa phương.</p>
+                <p><b>Hiện nay, đền là điểm sinh hoạt văn hóa – tâm linh quan trọng của người dân Ích Hậu và các xã lân cận.</b></p>
+            </div>
+            <div class="section">
+                <h3>3. Ý nghĩa và giá trị</h3>
+                <p><b>Giá trị văn hóa – tâm linh:</b> Đền Cả là nơi cung cấp tín ngưỡng Phật giáo và bản sắc văn hóa vùng quê Hà Tĩnh, giúp con người tìm về sự yên bình trong tâm hồn.</p>
+                <p><b>Giá trị lịch sử:</b> Là chứng nhân của nhiều giai đoạn phát triển làng xã, phản ánh đời sống tinh thần, đạo đức của nhân dân qua nhiều thế hệ.</p>
+                <p style="text-indent:10cm;"><img src="anhth\denca4.jpg" width="800px" height="500px"></p>
+                <div>
+                    <p style="text-indent: 20cm; font-size:20px">Đền Cả</p>
+                </div> 
+            </div>
+            <hr>
+       <!-- Chùa Phổ Độ (nằm trực tiếp trong div chính) -->
+            <h2>Chùa Phổ Độ</h2>
+            <div class="section">
+                <h3>1. Tên và vị trí địa lý</h3>
+                <p><b>Tên chính thức:</b> Chùa Phổ Độ.</p>
+                <p><b>Trụ trì:</b> Đại đức Thích Hạnh Minh.</p>
+                <p><b>Vị trí:</b> Tọa lạc tại xã Hộ Độ, trước đây thuộc huyện Lộc Hà, Tỉnh Hà Tĩnh. Nay, xã Hộ Độ đã được sáp nhập vào thành phố Hà Tĩnh.</p>
+                <p><b>Vị trí tương đối:</b> Xã Hộ Độ cách trung tâm huyện lỵ Lộc Hà khoảng 9 km. Từ thành phố Hà Tĩnh chạy dọc tỉnh lộ 9 khoảng 5 km</p>
+                <p> thì đến chân cầu Hộ Độ, nhìn bên tay trái sẽ thấy chùa.</p>
+                <p><b>Phương tiện di chuyển:</b> Xe ô tô, xe máy,...</p>
+            </div>
+            <div class="section">
+                <h3>2. Lịch sử và nguồn gốc hình thành</h3>
+                <p>Chùa Phổ Độ có lịch sử lâu đời từ thế kỷ XVII. Qua thời gian, chùa được tu sửa, trùng tu. Hiện nay, chùa được xây dựng trên</p>
+                <p>diện tích khoảng 9.825,7 mét vuông, bên cạnh dòng sông Hộ Độ, kết nối giữa kiến trúc cổ kính và hiện đại.</p>
+            </div>
+            <div class="section">
+                <h3>3. Ý nghĩa và giá trị</h3>
+                <p><b>Ý nghĩa:</b> Chùa Phổ Độ không chỉ là điểm tôn giáo linh thiêng mà còn là nguồn lực văn hóa – kinh tế – sinh thái của Hà Tĩnh.</p>
+                <p> Nó mang thông điệp: “Hướng con người đến thiện lành, gắn kết cộng đồng và phát triển du lịch</p>
+                <p> bền vững dựa trên nền tảng cổ truyền và phong tục thờ Phật đặc trưng của người Hà Tĩnh.”</p>
+                <p><b>Giá trị về văn hóa – lịch sử:</b> Lưu giữ sản phẩm Phật giáo vùng Bắc Trung Bộ. Chùa Phổ Độ được khởi động từ thế kỷ XVII,</p>
+                <p> trải qua nhiều lần trùng tu nhưng vẫn giữ được vật liệu cấu trúc cổ truyền và phong tục thờ Phật đặc thù của người Hà Tĩnh.</p>
+                <p> Đây là nơi thể hiện tư tưởng nhân ái, từ bi, mộng nghĩa của Phật giáo Việt Nam.</p>
+                <p><b>Trung tâm sinh hoạt văn hóa tâm linh:</b> Với người dân địa phương, chùa không chỉ là nơi lễ Phật mà còn là không gian gặp gỡ,</p>
+                <p> giao lưu văn hóa — nơi tổ chức các hoạt động như hoa ngọc tri ân, cầu an đầu năm, giảng pháp, dạy đạo đức cho thanh thiếu niên.</p>
+                <p> Điều này giúp duy trì truyền thống tinh thần và tinh thần cộng đồng trong đời sống hiện đại.</p>
+                <p><b>Biểu tượng văn hóa địa phương:</b> Linh vật “rồng chầu” để, kiến trúc hài hòa bên sông Hộ Độ.</p>
+                <p style="text-indent:10cm;"><img src="./anhth/chuaphodo1.png" width="800px" height="500px"></p> 
+            </div>
+            <hr>
+        <!-- Vinpear (nằm trực tiếp trong div chính) -->
+            <h2>Vinpear</h2>
+            <div class="section">
+                <h3>1. Tên và vị trí địa lý</h3>
+                <p><b>Tên gọi:</b> Khu nghỉ dưỡng / biệt thự biển Vinpear Discovery Hà Tĩnh / Vinpear Cửa Sót.</p>
+                <p><b>Vị trí địa lý:</b> Nằm tại xã Thịnh Lộc và xã Thạch Bằng, huyện Lộc Hà, Tỉnh Hà Tĩnh.</p>
+                <p><b>Cách di chuyển:</b> Từ Trường Nguyễn Văn Trỗi đi Vinpear Cửa Sót mất khoảng 20–25 phút, qua tuyến Phù Lưu – Thạch Kim – Thạch Bằng – Thịnh Lộc.</p>
+            </div>
+            <div class="section">
+                <h3>2. Lịch sử và nguồn gốc</h3>
+                <p><b>Nguồn gốc hình thành:</b> Vinpear Lộc Hà do VinGroup xây dựng tại Thịnh Lộc, Lộc Hà khoảng năm 2016 để phát triển du lịch biển Cửa Sót.</p>
+                <p><b>Sự kiện:</b> Lễ khai trương Vinpear-Cửa Sót tại xã Thịnh Lộc, Lộc Hà vào ngày 29/4/2017.</p>
+            </div>
+            <div class="section">
+                <h3>3. Ý nghĩa và giá trị</h3>
+                <p><b>Giá trị về kinh tế:</b> Tạo ra doanh thu lớn từ dịch vụ nghỉ dưỡng, khách sạn, vui chơi giải trí. Tăng lợi nhuận sau thuế đều đặn,</p>
+                <p> góp phần phát triển kinh tế doanh nghiệp.</p>
+                <p><b>Giá trị văn hóa:</b> Vinpear Cửa Sót góp phần bảo tồn văn hóa Hà Tĩnh, quảng bá hình ảnh vùng biển Lộc Hà và thúc đẩy giao</p>
+                <p> thoa văn hóa giữa khách hàng với người dân địa phương.</p>
+                <p style="text-indent:10cm;"><img src="./anhth/viper1.png" width="800px" height="500px"></p> 
+            </div>
+            <hr>
+        <!-- Biển Xuân Hải (nằm trực tiếp trong div chính) -->
+            <h2>Biển Xuân Hải</h2>
+            <div class="section">
+                <h3>1. Tên và vị trí địa lý</h3>
+                <p><b>Vị trí địa lý:</b> Xã Bạch Đằng, huyện Lộc Hà, cách thành phố Hà Tĩnh khoảng 15 km về phía Đông Bắc.</p>
+                <p><b>Cách di chuyển:</b> Từ Trường THPT Nguyễn Văn Trỗi (Thạch Hà, Hà Tĩnh) → đi theo đường tỉnh 22 về hướng Lộc Hà</p>
+                <p> → Chạy theo biển chỉ dẫn đến xã Bạch Đằng → tiếp tục chạy thẳng khoảng 3–4 km là đến biển Xuân Hải.</p>
+            </div>
+            <div class="section">
+                <h3>2. Lịch sử và nguồn gốc</h3>
+                <p><b>Tên gọi:</b> Xuân Hải (nghĩa “biển mùa xuân”) không được xác định rõ ràng về nguồn gốc chính thức. Khu vực này vốn</p>
+                <p> là một phần của huyện Thạch Hà cũ và đến năm 2007 được tách thành huyện Lộc Hà.</p>
+                <p><em>Xuân Hải</em> chủ yếu là làng chài ven biển nên ít gắn kết với truyền thuyết lịch sử lớn; thay vào đó, nơi đây mang đậm bản</p>
+                <p> sắc văn hóa biển miền Trung. Người dân địa phương duy trì nghề đánh cá và có những lễ hội truyền thống như lễ Cầu Ngư</p>
+                <p> (cầu cho mưa thuận gió hòa). Hàng năm, vùng Lộc Hà – trong đó có Xuân Hải – tổ chức Lễ hội Du lịch Biển (chủ đề “Lộc Hà – Sắc màu của biển”)</p>
+                <p> thúc đẩy quảng bá giá trị văn hóa, ẩm thực và cảnh quan biển đặc sắc của địa phương.</p>
+                <p style="text-indent:10cm;"><img src="./anhth/bien1.png" width="800px" height="500px"></p> 
+            </div>
+            <hr>
+       <!-- Chùa Trúc Lâm Thanh Lương (nằm trực tiếp trong div chính) -->
+            <h2>Chùa Trúc Lâm Thanh Lương</h2>
+            <div class="section">
+                <h3>1. Tên và vị trí địa lý</h3>
+                <p><b>Tên gọi:</b> Chùa Trúc Lâm Thanh Lương.</p>
+                <p><b>Vị trí địa lý:</b> Thuộc xã Phù Lưu, huyện Lộc Hà, tỉnh Hà Tĩnh.</p>
+                <p><b>Cách di chuyển:</b> Từ Trường THPT Nguyễn Văn Trỗi (xã Phù Lưu), đi khoảng 3–4 km</p>
+                <p> theo hướng ra biển Lộc Hà, chỉ mất 10–15 phút bằng xe máy hoặc xe đạp. Đường đi</p>
+                <p> khá thuận tiện, có thể kết hợp tham quan các điểm gần đó như bãi biển Xuân Hải, khu du lịch biển Lộc Hà.</p>
+            </div>
+            <div class="section">
+                <h3>2. Lịch sử và nguồn gốc</h3>
+                <p><b>Nguồn gốc hình thành:</b> Chùa được xây dựng từ thời Hậu Lê, ban đầu có tên là Thanh Quang Tự, do tổ dòng họ Phạm Nhật sáng lập.</p>
+                <p><b>Quá trình trùng tu:</b> Sau thời gian dài hư hỏng, chùa được trùng tu vào năm 2008 và hoàn thành năm 2010, mang phong cách cổ kính nhưng vẫn giữ nét hiện đại.</p>
+                <p><b>Giá trị văn hóa:</b> Là nơi sinh hoạt tâm linh của người dân Lộc Hà, đồng thời lưu giữ nhiều giá trị văn hóa – lịch sử – tín ngưỡng của địa phương.</p>
+            </div>
+            <div class="section">
+                <h3>3. Ý nghĩa và giá trị</h3>
+                <p><b>Giá trị văn hóa – tâm linh:</b> Chùa là nơi nuôi dưỡng đời sống tinh thần, giúp người dân hướng thiện, chăm sóc truyền thống Phật giáo Trúc Lâm Yên Tử.</p>
+                <p><b>Giá trị lịch sử – nhân văn:</b> Gắn liền với quá trình phát triển khu vực Lộc Hà, là địa chỉ văn hóa, tín ngưỡng tiêu biểu của Hà Tĩnh.</p>
+                <p><b>Thông điệp:</b> Chùa Trúc Lâm Thanh Lương là điểm đến bình an, giúp mỗi người tìm lại sự tĩnh lặng và biết ơn trong cuộc sống.</p>
+               <p style="text-indent:10cm;"><img src="./anhth/truclam1.png" width="800px" height="500px"></p> 
+            </div>
+            <hr>
+        <!-- Ngã Ba Đồng Lộc (nằm trực tiếp trong div chính) -->
+            <h2>Ngã Ba Đồng Lộc</h2>
+            <div class="section">
+                <h3>1. Tên và vị trí địa lý</h3>
+                <p><b>Tên gọi:</b> Khu di tích lịch sử Ngã Ba Đồng Lộc.</p>
+                <p><b>Vị trí địa lý:</b> Thuộc xã Đồng Lộc, huyện Can Lộc, tỉnh Hà Tĩnh.</p>
+                <p><b>Cách di chuyển:</b> Từ Trường THPT Nguyễn Văn Trỗi (Lộc Hà) đến Ngã Ba Đồng Lộc</p>
+                <p> mất khoảng 1 giờ 10 phút (khoảng 45 km), theo tuyến đường QL15B – QL1A – DT551.</p>
+            </div>
+            <div class="section">
+                <h3>2. Lịch sử và nguồn gốc</h3>
+                <p><b>Nguồn gốc hình thành:</b> Ngã Ba Đồng Lộc từng là điểm giao chiến ác liệt trong thời kỳ phản chiến chống Mỹ,</p>
+                <p> nơi giao nhau của nhiều tuyến đường huyết mạch nối liền Bắc – Nam.</p>
+                <p><b>Sự kiện:</b> Ngày 24/7/1968, mười cô gái thanh niên xung phong thuộc Tiểu đội 4, Đại đội 552,</p>
+                <p> Tổng đội 55 đã anh dũng hy sinh khi đang làm nhiệm vụ san vũng bom, bảo đảm giao thông.</p>
+                <p> Khu di tích được khánh thành và tôn tạo vào những năm 1990, được xếp hạng Di tích lịch sử cấp Quốc gia đặc biệt năm 2013.</p>
+            </div>
+            <div class="section">
+                <h3>3. Ý nghĩa và giá trị</h3>
+                <p><b>Giá trị lịch sử – văn hóa:</b> Ngã Ba Đồng Lộc là biểu tượng của chủ nghĩa anh hùng cách mạng của thanh niên Việt Nam trong thời chiến,</p>
+                <p> đồng thời là địa chỉ đỏ giáo dục truyền thống yêu nước, biết ơn thế hệ cha anh cho các thế hệ hôm nay.</p>
+                <p><b>Giá trị du lịch:</b> Là điểm đến tâm linh – lịch sử quan trọng của Hà Tĩnh, thu hút hàng vạn lượt khách mỗi năm, góp phần phát triển du lịch văn hóa – tâm linh của tỉnh.</p>
+                <p style="text-indent:10cm;"><img src="./anhth/ngaba1.png" width="800px" height="500px"></p> 
+                </div>
+                <style>
+                     .footer { 
+                    display: flex;
+                    border-radius:0;
+                    height:40px;
+                    align-items: center;
+                    gap: 0;
+                    background-color: #022938;
+                    width:100%;
+
+              
+         
+        }
+        
+          h4 {
+            text-indent: 15cm;
+            font-size: 30px;
+            color:white;
+        }
+
+        span img {
+            border-radius: 50% ;
+        }
+        .para1 {
+            color:white;
+            text-indent: 0.7cm;
+        }
+                </style>
+    <footer class="footer">
+       <span><img src="./anhth/logotruong.jpg" width="70px" height="70px"></span>
+<span id="para1" class="para1">A3K57-NVT</span>
+<h4>LIÊN HỆ</h4>
+    </footer>
+</div>
+<style>    
+        footer { 
+                background-color: #0e4250;
+                color: #8e8989; 
+                padding: 20px; 
+                text-align: center; 
+            }
+        .footer-content { 
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: space-around; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            color:rgb(255, 255, 255); 
+        }
+        .footer-section { 
+            flex: 1; 
+            min-width: 200px; 
+            margin: 10px;
+            left: 50%;
+
+        }
+        .footer-section h5 { 
+            margin-bottom: 10px;
+            padding-top:40px;
+            font-size: 25px; 
+        }
+        .footer-section ul { 
+            list-style: none; 
+            padding: 0;
+            display:block;
+            align-items: center;
+            margin-bottom: 1rem;
+    
+        }
+        .footer-section ul li { 
+            margin: 5px 0;
+            font-size: 20px;
+            padding: 6px; 
+        }
+        .footer-section ul li a { 
+            color: #ffffff; 
+            text-decoration: none;
+            padding-right: 10px;
+             display: block;
+            flex-direction: column;
+            gap: 1rem; 
+        }
+        .footer-section ul li a:hover { 
+            color: #838181;
+        }
+        .social-icons { display: flex; 
+            justify-content: center; 
+            gap: 10px; 
+        }
+        .social-icons a { 
+            color: #fff; 
+            font-size: 20px; 
+        }
+        .newsletter { 
+            margin-top: 10px; 
+        }
+        .newsletter input { 
+            padding: 5px; 
+            margin-right: 5px; 
+        }
+        .newsletter button { 
+            padding: 5px 10px; 
+            background-color: #007bff; 
+            color: #fff; 
+            border: none; 
+            cursor: pointer; 
+        }
+        .copyright { 
+            margin-top: 20px; 
+            font-size: 14px; 
+        }
+         
+    
+    </style>
+    <!-- Main content here -->
+
+    <footer>
+        <div class="footer-content">
+        
+            <div class="footer-section">
+                <h5>Khám Phá</h5>
+                <ul>
+                    <li><a href="./index.html">Trang chủ</a></li>
+                    <li><a href="./Giới thiệu.html">Giới thiệu</a></li>
+                    <li><a href="./co.html">Tin tức/sự kiện</a></li>
+                    <li><a href="./Liên hệ.html">Liên hệ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h5>Thông tin liên hệ</h5>
+                <p>Email: mamninh2108@gmal.com</p>
+                <p>SDT: 0395316013</p>
+                <p>Địa chỉ: A3K57-NVT (Mai Phụ-Thạch Hà-Hà Tĩnh)</p>
+            </div>
+            <div class="footer-section">
+                <h5>Theo dõi </h5>
+                <div class="social-icons">
+                    <style>.facebook img {border-radius: 50%;}</style>   
+                    <nav class="facebook">
+                       <a href="https://www.facebook.com/profile.php?id=61550020483443"><img src="anhkhac\logofb5.jpg" width="30px"></a>
+                    </nav>
+                    <style>.instagram img {border-radius: 50%;}</style>
+                    <nav class="instagram">
+                        <a href="https://www.instagram.com/a3k57_nvt/"><img src="anhkhac\logoig.jpg" width="30px"></a>
+                    </nav>
+                    <style>.tiktok img {border-radius: 50%;}</style>
+                    <nav class="tiktok">
+                        <a href="https://www.tiktok.com/@a3k57_nvt32"><img src="anhkhac\logott.jpg" width="30px"></a>
+                    </nav>
+                </div>
+                <div class="newsletter">
+                    <input type="email" placeholder="email">
+                    <button>Gửi</button>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 Mời các bạn tham quan trang web của tôi.
+        </div>
+    </footer>
+</body>
+</html>
+    
